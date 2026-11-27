@@ -1,0 +1,3 @@
+Selected from the supplied title list: Project 7 – Handwritten Digit and Character Recognition System.
+Source objective: preprocess scanned handwritten images through noise removal and binarization, then segment and classify individual digits or characters for automated form processing.
+The implementation in this starter package uses EMNIST ByClass and a CNN. The current UI predicts one character per uploaded image; full line segmentation is listed as future work.
